@@ -1,103 +1,58 @@
-# IRCTC Accessibility Audit
+# ♿ IRCTC Accessibility Audit
 
-## Project Overview
+An accessibility and repository architecture audit of the IRCTC website. The goal was to find accessibility barriers, document them clearly, and organise the project in a clean, professional structure.
 
-This project focuses on conducting an accessibility audit of the IRCTC website.
-The purpose of this audit is to identify accessibility barriers that may affect users with disabilities,
-including users who depend on keyboards, screen readers, and other assistive technologies.
+## 🎯 Objective
 
-The project also organizes audit evidence, findings, and testing resources in a structured repository.
+- Test the IRCTC website for accessibility issues
+- Document each finding with evidence (screenshots)
+- Set up a clear repository structure with documentation
 
-## Objectives
+## 🔍 What I Did
 
-- Identify accessibility issues on the IRCTC website.
-- Review website components against WCAG accessibility guidelines.
-- Document accessibility issues with screenshots and evidence.
-- Record the impact and severity of each issue.
-- Provide recommendations for improving accessibility.
-- Maintain a structured repository for future development and testing.
+- Ran accessibility checks using **Google Lighthouse**
+- Tested the website using **keyboard navigation** (Tab, Shift + Tab, Enter)
+- Recorded the issues in an **audit spreadsheet** with supporting screenshots
+- Organised the repository into client, server, docs and tests folders with a README
 
-## Audit Scope
+## 📁 Repository Structure
 
-The audit focuses on the following areas:
+```
+irctc-accessibility-audit-/
+├── client/      # Placeholder for the client-side code
+├── docs/        # Screenshots and evidence (for example, WEB-005.png)
+├── server/      # Placeholder for the server-side code
+├── tests/       # Audit spreadsheet (accessibility-audit.xlsx)
+├── package.json
+└── README.md
+```
 
-- Form fields and input controls
-- Dropdown and menu controls
-- Accessible names and ARIA attributes
-- Alternative text for images
-- Form labels
-- Button and text color contrast
-- Keyboard and assistive technology accessibility
+## 📊 Audit Report
 
-## Audit Findings
+The detailed findings are in [`tests/accessibility-audit.xlsx`](tests/accessibility-audit.xlsx), and the screenshots are in the [`docs`](docs) folder.
 
-The audit findings are documented in the `tests/accessibility-audit.xlsx` file.
+| Area | Method | Where to Find It |
+| --- | --- | --- |
+| Automated accessibility checks | Google Lighthouse | Audit spreadsheet |
+| Keyboard navigation | Manual testing | Audit spreadsheet |
+| Evidence | Screenshots | `docs/` folder |
 
-Each finding includes relevant information such as:
+> Add 2 or 3 of your key findings here, for example the issue found, the page where it appeared and your suggested fix.
 
-- Issue ID
-- Affected website component
-- Accessibility problem
-- WCAG reference
-- Evidence
-- Severity
-- User impact
-- Recommended fix
-- Issue status
+## 🛠️ Tools Used
 
-## Evidence
+- Google Lighthouse
+- Keyboard navigation testing
+- Git and GitHub
+- Microsoft Excel (for the audit sheet)
 
-Screenshots and Lighthouse evidence are stored in the `docs` directory.
+## 📚 What I Learned
 
-The documented issues include:
+- How to run and read a Lighthouse accessibility report
+- Why keyboard accessibility matters for users who cannot use a mouse
+- How to document issues in a clear, structured way
+- How to organise a repository with proper folders and documentation
 
-- `WEB-001.png`
-- `WEB-002.png`
-- `WEB-003.png`
-- `WEB-004.png`
-- `WEB-005.png`
+## 👩‍💻 Author
 
-## Repository Structure
-
-    irctc-accessibility-audit/
-    ├── client/
-    ├── docs/
-    │   ├── lighthouse-evidence/
-    │   ├── WEB-001.png
-    │   ├── WEB-002.png
-    │   ├── WEB-003.png
-    │   ├── WEB-004.png
-    │   └── WEB-005.png
-    ├── server/
-    ├── tests/
-    │   ├── .gitkeep
-    │   └── accessibility-audit.xlsx
-    ├── package.json
-    └── README.md
-
-## Tools and Technologies
-
-- HTML
-- CSS
-- JavaScript
-- Lighthouse
-- WCAG Accessibility Guidelines
-- Git
-- GitHub
-- Microsoft Excel
-
-## Project Status
-
-The initial repository architecture and accessibility audit documentation have been completed.
-
-The audit findings are documented and require further review, implementation of fixes, and re-testing.
-
-## Future Work
-
-- Review and fix the identified accessibility issues.
-- Perform manual keyboard accessibility testing.
-- Test the website using screen readers.
-- Re-test the website using Lighthouse.
-- Update the audit spreadsheet after fixes.
-- Add automated accessibility testing.
-- Maintain accessibility documentation and evidence.
+**Swati Bhoi** — BCA Student & Frontend Web Developer
